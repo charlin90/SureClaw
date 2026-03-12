@@ -1,0 +1,14 @@
+{
+  "nanobot_repo": "https://github.com/ai16z/nanobot",
+  "local_original": "src/nanobot",
+  "local_custom": "src/nanobot_custom",
+  "patches_dir": "patches",
+  "backup_dir": "backups",
+  "vendor_dir": "vendor",
+  "auto_apply_patches": true,
+  "conflict_resolution": "manual",
+  "create_vendor_copy": true,
+  "track_modifications": true,
+  "project_name": "sureclaw",
+  "project_version": "0.1.0"
+}
